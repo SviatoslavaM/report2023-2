@@ -1,0 +1,206 @@
+<!doctype html>
+<html lang="uk">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>ШКМ — Листопад 2026 · Група 2023-2</title>
+<style>
+:root{--bg:#f4f6f1;--ink:#14262e;--mut:#55666d;--card:rgba(255,255,255,.72);--line:rgba(20,38,46,.1);--a:#1f6f5c;--a2:#c6e66b;--a3:#7fd1b9;--glow:rgba(127,209,185,.45);box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px);color-scheme:light}
+@media(prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0d1a1f;--ink:#eaf2ee;--mut:#9fb2ab;--card:rgba(255,255,255,.06);--line:rgba(255,255,255,.12);--a:#7fd1b9;--a2:#d4f27a;--a3:#2f7d6a;--glow:rgba(47,125,106,.5);color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#0d1a1f;--ink:#eaf2ee;--mut:#9fb2ab;--card:rgba(255,255,255,.06);--line:rgba(255,255,255,.12);--a:#7fd1b9;--a2:#d4f27a;--a3:#2f7d6a;--glow:rgba(47,125,106,.5);color-scheme:dark}
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:70px}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.65 system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;overflow-x:hidden}
+body::before{content:"";position:fixed;inset:-20% -10% auto;height:70vh;background:radial-gradient(40% 50% at 20% 30%,var(--glow),transparent),radial-gradient(35% 45% at 80% 20%,color-mix(in srgb,var(--a2) 35%,transparent),transparent);filter:blur(40px);z-index:-1;pointer-events:none}
+.wrap{max-width:1080px;margin:auto;padding:0 20px}
+h1,h2,h3,p{margin:0}
+.top{position:sticky;top:0;z-index:10;backdrop-filter:blur(16px);background:color-mix(in srgb,var(--bg) 70%,transparent);border-bottom:1px solid var(--line);padding-top:env(safe-area-inset-top,0px)}
+.top .wrap{display:flex;align-items:center;justify-content:space-between;height:56px;gap:10px}
+.brand{font-weight:900;font-size:22px;letter-spacing:-.05em;display:flex;align-items:center;gap:8px}.brand i{color:var(--a);font-style:normal}
+.brand img{height:36px;width:auto;display:block}.brand .dk{display:none}
+@media(prefers-color-scheme:dark){:root:not([data-theme="light"]) .brand .lt{display:none}:root:not([data-theme="light"]) .brand .dk{display:block}}
+:root[data-theme="dark"] .brand .lt{display:none}:root[data-theme="dark"] .brand .dk{display:block}
+.brand label{position:relative;cursor:pointer;display:inline-flex;align-items:center}.brand input{position:absolute;inset:0;opacity:0;cursor:pointer;width:100%}
+.brand .lh{font-size:12px;font-weight:700;letter-spacing:0;color:var(--a);border:1px dashed var(--a);border-radius:99px;padding:3px 10px}
+.top nav{display:flex;gap:6px;align-items:center}
+.top a,.tg{font-size:14px;color:var(--ink);text-decoration:none;padding:6px 12px;border-radius:99px;border:1px solid var(--line);background:var(--card);cursor:pointer;font-family:inherit}
+.eyebrow{font-size:12px;font-weight:800;letter-spacing:.12em;text-transform:uppercase;color:var(--a)}
+.hero{padding:56px 0 30px;display:grid;grid-template-columns:1.2fr 1fr;gap:32px;align-items:center}.hero.solo{grid-template-columns:1fr}
+h1{font-size:clamp(42px,8vw,88px);line-height:1;letter-spacing:-.06em;margin:14px 0 22px;font-weight:900}
+h1 span{background:linear-gradient(90deg,var(--a),var(--a2));-webkit-background-clip:text;background-clip:text;color:transparent}
+.lead{font-size:clamp(18px,2.4vw,21px);color:var(--mut);max-width:58ch}
+.stats{display:flex;flex-wrap:wrap;gap:10px;margin-top:26px}
+.stat{padding:8px 16px;border-radius:99px;background:var(--card);border:1px solid var(--line);font-size:14px;color:var(--mut)}.stat b{color:var(--ink);font-size:19px;margin-right:6px}
+section{padding:40px 0}
+h2{font-size:clamp(28px,5vw,46px);line-height:1.1;letter-spacing:-.04em;margin:10px 0 12px}
+.sub{color:var(--mut);max-width:60ch;margin-bottom:24px}
+.bento,.q{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:24px;padding:22px;backdrop-filter:blur(10px);transition:transform .3s,border-color .3s}
+.card:hover{transform:translateY(-3px);border-color:var(--a)}
+.tag{display:inline-block;font-size:12px;font-weight:800;padding:4px 12px;border-radius:99px;background:color-mix(in srgb,var(--a2) 30%,transparent);margin-bottom:12px}
+.card h3{font-size:21px;line-height:1.25;margin-bottom:6px;letter-spacing:-.02em}
+.card p{color:var(--mut)}
+code{background:color-mix(in srgb,var(--a) 16%,transparent);padding:1px 7px;border-radius:7px;font-size:.9em}
+.more{margin-top:10px;font:inherit;font-size:14px;font-weight:700;color:var(--a);background:none;border:0;padding:0;cursor:pointer}
+.det{display:grid;grid-template-rows:0fr;transition:grid-template-rows .35s}.det>div{overflow:hidden}.card.open .det{grid-template-rows:1fr}
+.row{margin-top:12px;padding-top:10px;border-top:1px dashed var(--line)}.row.f{border:0;margin:0;padding:0}.row b{display:block;font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:var(--a);margin-bottom:2px}
+.demo{border-radius:28px;padding:clamp(20px,4vw,40px);background:linear-gradient(135deg,#1f6f5c,#143d36);color:#fff;overflow:hidden}
+.demo .eyebrow{color:#d4f27a}.demo h2{color:#fff}.demo .sub{color:#cfe3db}
+.tabs{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:16px}
+.tabs button{font:inherit;font-size:14px;font-weight:700;padding:8px 16px;border-radius:99px;border:1px solid rgba(255,255,255,.3);background:rgba(255,255,255,.1);color:#fff;cursor:pointer}
+.tabs button[aria-selected=true]{background:#d4f27a;color:#143d36;border-color:transparent}
+.pan{display:none}.pan.on{display:block}
+.code{background:#0c2823;border-radius:14px;padding:14px 16px;font:15px/1.7 ui-monospace,Menlo,Consolas,monospace;color:#e4eee9;overflow-x:auto;white-space:pre}
+.code em{font-style:normal;color:#d4f27a}
+.fld{display:flex;gap:14px;flex-wrap:wrap;align-items:center;margin-bottom:14px}.fld label{font-size:14px;color:#cfe3db;display:flex;align-items:center;gap:8px}
+.fld input{font:inherit;font-size:16px;padding:8px 12px;border-radius:10px;border:0;background:#fff;color:#14262e;width:90px}.fld input.w{width:min(100%,260px)}
+.chips{display:flex;gap:6px;flex-wrap:wrap;margin-top:14px}.chip{background:#d4f27a;color:#143d36;border-radius:8px;padding:5px 11px;font-weight:800;min-width:34px;text-align:center}
+.chip small{display:block;font-weight:600;font-size:11px;opacity:.7}
+.sw{font:inherit;font-size:15px;font-weight:700;padding:10px 18px;border-radius:14px;border:2px solid rgba(255,255,255,.3);background:transparent;color:#fff;cursor:pointer}
+.sw[aria-pressed=true]{background:#d4f27a;color:#143d36;border-color:#d4f27a}
+.res{display:grid;gap:8px;margin-top:14px}.res div{display:flex;justify-content:space-between;gap:10px;align-items:center;background:rgba(255,255,255,.08);border-radius:12px;padding:10px 14px;font:15px ui-monospace,Menlo,Consolas,monospace;flex-wrap:wrap}
+.tf{font-weight:800;padding:2px 12px;border-radius:99px}.t{background:#d4f27a;color:#143d36}.fa{background:rgba(255,255,255,.2);color:#fff}
+.hint{font-size:13px;color:#cfe3db;margin-top:12px}
+.lv{display:none}
+.gal{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
+figure.ph{margin:0;position:relative}
+.ph .box{position:relative;aspect-ratio:4/3;border-radius:20px;overflow:hidden;background:var(--card);border:1px solid var(--line)}
+.ph img{width:100%;height:100%;object-fit:cover;display:block;cursor:zoom-in;transition:transform .4s}.ph:hover img{transform:scale(1.04)}
+.ph.empty .box{border:2px dashed var(--a);display:flex;align-items:center;justify-content:center;color:var(--a);cursor:pointer;font-weight:700;font-size:15px}
+.ph input{position:absolute;inset:0;opacity:0;cursor:pointer;width:100%}
+.ph .rm{position:absolute;top:8px;right:8px;border:0;border-radius:99px;background:rgba(0,0,0,.6);color:#fff;font-size:13px;padding:5px 12px;cursor:pointer;z-index:2}
+.tools{display:none;position:sticky;top:60px;z-index:9;margin:12px 0;padding:12px 16px;border-radius:16px;background:var(--a2);color:#10241f;font-size:14px;align-items:center;gap:12px;flex-wrap:wrap}
+.ed .tools{display:flex}.tools button{font:inherit;font-weight:800;border:0;border-radius:99px;padding:8px 18px;background:#10241f;color:#fff;cursor:pointer}
+.lb{position:fixed;inset:0;background:rgba(0,0,0,.88);display:none;align-items:center;justify-content:center;z-index:50;padding:20px;cursor:zoom-out}.lb.on{display:flex}.lb img{max-width:100%;max-height:100%;border-radius:12px}
+.close{margin:20px 0 48px;padding:clamp(24px,5vw,44px);border-radius:28px;background:linear-gradient(135deg,var(--a2),var(--a3));color:#10241f}
+.close h2{color:#10241f}.close p{max-width:60ch}
+.qbox{margin-top:16px;padding:16px 18px;border-radius:16px;background:rgba(255,255,255,.55);font-weight:600}
+.btn{margin-top:14px;font:inherit;font-weight:800;border:0;border-radius:99px;padding:12px 22px;background:#10241f;color:#fff;cursor:pointer}
+.ans{margin-top:12px;display:none}.ans.show{display:block}
+footer{padding:24px 0 40px;color:var(--mut);font-size:14px;border-top:1px solid var(--line)}
+.rv{opacity:0;transform:translateY(22px);transition:opacity .7s,transform .7s}.rv.in{opacity:1;transform:none}
+@media(prefers-reduced-motion:reduce){.rv{opacity:1;transform:none;transition:none}html{scroll-behavior:auto}.card,.det,.ph img{transition:none}}
+@media(max-width:680px){.bento,.q,.hero{grid-template-columns:1fr}.gal{grid-template-columns:repeat(2,minmax(0,1fr))}.top nav a{display:none}.hero{padding-top:36px}}
+@media print{.top,.btn,.more,.tools,.tabs{display:none}.rv{opacity:1;transform:none}.det{grid-template-rows:1fr}.pan{display:block;margin-bottom:12px}.card{break-inside:avoid}}
+</style>
+</head>
+<body>
+<header class="top"><div class="wrap"><div class="brand" id="brand">ШКМ<i>.</i></div><nav><a href="#tech">Технології</a><a href="#try">Спробуйте</a><a href="#skills">Розвиток</a><a href="#photos" id="pl">Фото</a><button class="tg" id="tg" aria-label="Змінити тему">◐</button></nav></div></header>
+<main class="wrap">
+<div class="tools"><span id="tm">Режим редагування: натисніть на порожню рамку, щоб додати фото. Логотип — у шапці.</span><button id="ad">＋ Ще місце для фото</button><button id="sv">Зберегти для батьків</button></div>
+<div class="hero solo" id="hero"><div class="rv"><div class="eyebrow">Листопад 2026 · Група 2023-2</div>
+<h1>Наш листопад <span>у ШКМ</span></h1>
+<p class="lead"><b>Добрий день, шановні батьки!</b> Цього місяця учні вчилися програмувати рішення: перевіряти умови, автоматизувати повторювані дії та працювати з текстом у JavaScript. Досліджували нові інструменти, виконували практичні завдання та працювали в парах.</p>
+<div class="stats"><span class="stat"><b>4</b>теми з JavaScript</span><span class="stat"><b>3</b>види циклів</span><span class="stat"><b>4</b>особисті якості</span></div></div>
+<div id="hp"></div></div>
+
+<section id="tech"><div class="eyebrow rv">01 · Технічні навички</div><h2 class="rv">Що вивчали у листопаді</h2>
+<p class="sub rv">Усі теми — про те, як змусити програму думати й виконувати роботу самостійно. Кнопка «Детальніше» — пояснення простими словами.</p>
+<div class="bento">
+<article class="card rv"><span class="tag">01 · Логіка</span><h3>Як програма приймає рішення?</h3><p>Логічні оператори І (<code>&amp;&amp;</code>), АБО (<code>||</code>), НЕ (<code>!</code>) та тернарний оператор. Вчилися поєднувати умови й обирати результат залежно від їх виконання.</p>
+<button class="more">Детальніше ↓</button><div class="det"><div><div class="row"><b>Простими словами</b>Програма перевіряє умови, як людина: «якщо сонячно <i>і</i> є вільний час — іду гуляти». Спробуйте в блоці нижче.</div></div></div></article>
+<article class="card rv"><span class="tag">02 · Цикл for</span><h3>Автоматизація повторень</h3><p>Досліджували цикл <code>for</code> та виконували завдання, у яких потрібно повторювати певні дії за заданим правилом.</p>
+<button class="more">Детальніше ↓</button><div class="det"><div><div class="row"><b>Простими словами</b>Замість того щоб записувати одну й ту саму дію багато разів, її записують один раз і кажуть програмі, скільки разів повторити.</div></div></div></article>
+<article class="card rv"><span class="tag">03 · while та do…while</span><h3>Повторення за умовою</h3><p>Цикли з перевіркою умови до виконання дії (<code>while</code>) та після неї (<code>do...while</code>). Закріплювали у практичних завданнях і роботі в парах.</p>
+<button class="more">Детальніше ↓</button><div class="det"><div><div class="row"><b>Простими словами</b>Повторювати, доки умова виконується. Різниця: <code>while</code> спершу перевіряє, <code>do...while</code> спершу виконує, а потім перевіряє.</div></div></div></article>
+<article class="card rv"><span class="tag">04 · Рядки</span><h3>Як програма працює з текстом?</h3><p>Довжина рядка, індекси символів та метод <code>includes()</code> для перевірки наявності тексту. Аналізували складні задачі, що поєднують рядки й цикли.</p>
+<button class="more">Детальніше ↓</button><div class="det"><div><div class="row"><b>Простими словами</b>Кожна літера в тексті має свій номер (індекс), а <code>includes()</code> відповідає «так» або «ні»: чи є в тексті потрібне слово.</div></div></div></article>
+</div></section>
+
+<section id="try"><div class="demo rv"><div class="eyebrow">Інтерактив</div><h2>Спробуйте самі</h2>
+<p class="sub">Це міні-версії того, що учні робили на заняттях. Змінюйте значення — і дивіться результат.</p>
+<div class="tabs" role="tablist"><button role="tab" aria-selected="true">Логіка</button><button role="tab" aria-selected="false">Цикл for</button><button role="tab" aria-selected="false">Рядки</button></div>
+<div class="pan on"><div class="fld"><button class="sw" id="sa" aria-pressed="true">☀ Сонячно</button><button class="sw" id="sb" aria-pressed="true">⏱ Є вільний час</button></div><div class="res" id="lg"></div><p class="hint">Натискайте на кнопки: так змінюються значення <code style="background:rgba(255,255,255,.15)">true</code> / <code style="background:rgba(255,255,255,.15)">false</code>, а програма робить висновок.</p></div>
+<div class="pan"><div class="fld"><label>від <input type="number" id="f1" value="1" min="-50" max="50"></label><label>до <input type="number" id="f2" value="5" min="-50" max="100"></label><label>крок <input type="number" id="f3" value="1" min="1" max="20"></label></div><div class="code" id="fc"></div><div class="chips" id="lo"></div><p class="hint">Цикл записаний один раз, а виконується стільки разів, скільки потрібно.</p></div>
+<div class="pan"><div class="fld"><label>Текст <input type="text" class="w" id="s1" value="Школа комп’ютерної майстерності"></label><label>Шукати <input type="text" class="w" id="s2" value="школа"></label></div><div class="res" id="sr"></div><div class="chips" id="si"></div><p class="hint">Регістр має значення: «Школа» і «школа» для програми різні слова.</p></div>
+</div></section>
+
+<section id="skills"><div class="eyebrow rv">02 · Особистісний розвиток</div><h2 class="rv">Що розвивали через навчання</h2>
+<p class="sub rv">Робота з циклами та складними алгоритмічними задачами потребує значних розумових зусиль. Коротко: що тренували і за яких умов.</p>
+<div class="q">
+<article class="card rv"><span class="tag">🧗 Робота зі складним</span><div class="row f"><b>Що</b>Розбиратися у складних задачах і шукати рішення, навіть коли відповідь не очевидна.</div><div class="row"><b>Коли</b>Під час аналізу складних задач з циклами та рядками.</div></article>
+<article class="card rv"><span class="tag">🧩 Логічне мислення</span><div class="row f"><b>Що</b>Встановлювати зв’язки між умовами, діями та результатом.</div><div class="row"><b>Коли</b>Під час роботи з логічними операторами й умовами.</div></article>
+<article class="card rv"><span class="tag">🔭 Абстрактне мислення</span><div class="row f"><b>Що</b>Уявляти роботу алгоритму, не виконуючи кожну дію вручну.</div><div class="row"><b>Коли</b>Коли потрібно передбачити результат циклу.</div></article>
+<article class="card rv"><span class="tag">🎯 Уміння формулювати</span><div class="row f"><b>Що</b>Перетворювати задум на чіткі умови та послідовність команд.</div><div class="row"><b>Коли</b>Під час практичних завдань, у тому числі в парах.</div></article>
+</div></section>
+
+<section id="photos"><div class="eyebrow rv">03 · Фотохроніка</div><h2 class="rv">Листопад у кадрах</h2><div class="gal" id="gal"></div></section>
+
+<div class="close rv"><div class="eyebrow" style="color:#10241f">Вдома</div><h2>Привід для розмови</h2>
+<p>Це нагода почути про нові знання від самого учня.</p>
+<div class="qbox" id="qb"></div>
+<button class="btn" id="ab">Показати підказку для батьків</button>
+<p class="ans" id="an"></p></div>
+</main>
+<footer><div class="wrap" style="padding:0">Школа комп’ютерної майстерності · Група 2023-2 · Листопад 2026</div></footer>
+<div class="lb" id="lb"><img alt=""></div>
+<script type="application/json" id="data">{"p":[]}</script>
+<script>
+(function(){
+var d=document,$=function(i){return d.getElementById(i)};
+d.querySelectorAll('.more').forEach(function(b){b.addEventListener('click',function(){var c=b.closest('.card');b.textContent=c.classList.toggle('open')?'Згорнути ↑':'Детальніше ↓'})});
+$('tg').addEventListener('click',function(){var r=d.documentElement;var dk=r.dataset.theme?r.dataset.theme==='dark':matchMedia('(prefers-color-scheme:dark)').matches;r.dataset.theme=dk?'light':'dark'});
+var tb=d.querySelectorAll('.tabs button'),pn=d.querySelectorAll('.pan');
+tb.forEach(function(t,k){t.addEventListener('click',function(){tb.forEach(function(x,i){x.setAttribute('aria-selected',i===k);pn[i].classList.toggle('on',i===k)})})});
+function io(){var els=d.querySelectorAll('.rv:not(.in)');if('IntersectionObserver' in window){var o=new IntersectionObserver(function(e){e.forEach(function(x){if(x.isIntersecting){x.target.classList.add('in');o.unobserve(x.target)}})},{threshold:.12});els.forEach(function(e){o.observe(e)})}else els.forEach(function(e){e.classList.add('in')})}
+io();
+/* Логіка */
+function tf(v){return '<span class="tf '+(v?'t':'fa')+'">'+v+'</span>'}
+function lg(){var A=$('sa').getAttribute('aria-pressed')==='true',B=$('sb').getAttribute('aria-pressed')==='true';
+ $('lg').innerHTML='<div><span>сонячно <b>&amp;&amp;</b> є час</span>'+tf(A&&B)+'</div><div><span>сонячно <b>||</b> є час</span>'+tf(A||B)+'</div><div><span><b>!</b>сонячно</span>'+tf(!A)+'</div><div><span>(сонячно &amp;&amp; є час) ? ... : ...</span><b>'+((A&&B)?'Іду гуляти':'Лишаюсь вдома')+'</b></div>'}
+['sa','sb'].forEach(function(i){$(i).addEventListener('click',function(){this.setAttribute('aria-pressed',this.getAttribute('aria-pressed')!=='true');lg()})});lg();
+/* Цикл */
+function fl(){var a=parseInt($('f1').value,10),z=parseInt($('f2').value,10),s=parseInt($('f3').value,10);if(isNaN(a))a=1;if(isNaN(z))z=5;if(isNaN(s)||s<1)s=1;
+ $('fc').innerHTML='<em>for</em> (let i = '+a+'; i &lt;= '+z+'; i += '+s+') {\n  console.log(i);\n}';
+ var h='',n=0;for(var i=a;i<=z&&n<24;i+=s,n++)h+='<span class="chip">'+i+'</span>';if(!h)h='<span class="chip">порожньо: початок більший за кінець</span>';$('lo').innerHTML=h}
+['f1','f2','f3'].forEach(function(i){$(i).addEventListener('input',fl)});fl();
+/* Рядки */
+function esc(t){return t.replace(/[&<>"']/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]})}
+function sr(){var t=$('s1').value,q=$('s2').value;
+ $('sr').innerHTML='<div><span>text.length</span><b>'+t.length+'</b></div><div><span>text.includes("'+esc(q)+'")</span>'+tf(t.includes(q))+'</div>';
+ var h='';for(var i=0;i<Math.min(t.length,14);i++)h+='<span class="chip">'+(t[i]===' '?'␣':esc(t[i]))+'<small>'+i+'</small></span>';$('si').innerHTML=h}
+['s1','s2'].forEach(function(i){$(i).addEventListener('input',sr)});sr();
+/* Питання */
+var ab=$('ab'),an=$('an');$('qb').textContent='«Як змусити програму повторити одну дію сто разів, не записуючи її сто разів?»';
+an.innerHTML='Підказка: використати цикл (<code>for</code>, <code>while</code> або <code>do...while</code>) — дію записують один раз, а цикл повторює її. Попросіть пояснити на власному прикладі.';
+ab.addEventListener('click',function(){ab.textContent=an.classList.toggle('show')?'Сховати підказку':'Показати підказку для батьків'});
+/* Фото та логотип */
+var D={p:[]};try{D=JSON.parse($('data').textContent)}catch(e){}
+D.p=D.p||[];while(D.p.length<7)D.p.push(null);
+var ed=false,ns=null,lb=$('lb'),li=lb.querySelector('img');
+lb.addEventListener('click',function(){lb.classList.remove('on')});
+function loadImg(file,max,type,q,cb){var im=new Image(),url=URL.createObjectURL(file);im.onload=function(){var s=Math.min(1,max/Math.max(im.width,im.height)),c=d.createElement('canvas');c.width=Math.round(im.width*s);c.height=Math.round(im.height*s);c.getContext('2d').drawImage(im,0,0,c.width,c.height);URL.revokeObjectURL(url);cb(c.toDataURL(type,q))};im.src=url}
+function slot(i){var p=D.p[i],fg=d.createElement('figure'),bx=d.createElement('div');bx.className='box';fg.appendChild(bx);
+ if(p&&p.s){fg.className='ph';var im=new Image();im.src=p.s;im.alt='Фото з заняття';im.addEventListener('click',function(){li.src=p.s;lb.classList.add('on')});bx.appendChild(im);
+  if(ed){var rm=d.createElement('button');rm.className='rm';rm.textContent='Видалити';rm.addEventListener('click',function(){D.p[i]=null;draw()});bx.appendChild(rm)}}
+ else if(ed){fg.className='ph empty';var t=d.createElement('span');t.textContent='＋ Додати фото';bx.appendChild(t);var inp=d.createElement('input');inp.type='file';inp.accept='image/*';inp.addEventListener('change',function(){var fl=inp.files&&inp.files[0];if(fl)loadImg(fl,1200,'image/jpeg',.78,function(s){D.p[i]={s:s};draw()})});bx.appendChild(inp)}
+ else return null;
+ return fg}
+function drawLogo(){var br=$('brand');br.innerHTML='';
+ var L=D.logoL||D.logoD,K=D.logoD||D.logoL;
+ function mk(src,cl){var i=new Image();i.src=src;i.alt='ШКМ';i.className=cl;return i}
+ if(L){br.appendChild(mk(L,'lt'));br.appendChild(mk(K,'dk'))}else br.innerHTML='ШКМ<i>.</i>';
+ if(ed){[['logoL','☀ лого'],['logoD','☾ лого']].forEach(function(o){var k=o[0],lab=d.createElement('label');lab.className='lh';lab.title=k==='logoL'?'Логотип для світлої теми':'Логотип для темної теми';lab.appendChild(d.createTextNode(o[1]+(D[k]?' ✓':'')));var inp=d.createElement('input');inp.type='file';inp.accept='image/*';inp.addEventListener('change',function(){var fl=inp.files&&inp.files[0];if(fl)loadImg(fl,400,'image/png',1,function(s){D[k]=s;drawLogo()})});lab.appendChild(inp);br.appendChild(lab);if(D[k]){var x=d.createElement('button');x.className='tg';x.textContent='✕';x.title='Прибрати';x.addEventListener('click',function(){D[k]=null;drawLogo()});br.appendChild(x)}})}}
+function draw(){var g=$('gal'),h=$('hp'),n=0;drawLogo();g.innerHTML='';h.innerHTML='';
+ var hs=slot(0);if(hs)h.appendChild(hs);$('hero').classList.toggle('solo',!hs);
+ for(var i=1;i<D.p.length;i++){var s=slot(i);if(s){g.appendChild(s);if(D.p[i])n++}}
+ var show=ed||n>0;$('photos').style.display=show?'':'none';$('pl').style.display=show?'':'none'}
+draw();
+$('ad').addEventListener('click',function(){D.p.push(null);draw()});
+(async function(){try{var us=await claude.use('user');ns=await claude.use('artifact');if(us&&ns&&(await us.canEdit())){ed=true;d.body.classList.add('ed');draw()}}catch(e){}})();
+$('sv').addEventListener('click',async function(){
+ if(!ns)return;var tm=$('tm');tm.textContent='Зберігаю…';
+ try{var c=d.documentElement.cloneNode(true);
+  c.querySelector('#data').textContent=JSON.stringify(D).replace(/</g,'\\u003c');
+  ['gal','hp','lg','lo','sr','si','fc','qb','an'].forEach(function(i){c.querySelector('#'+i).innerHTML=''});
+  c.removeAttribute('data-theme');c.querySelector('body').className='';c.querySelector('#brand').innerHTML='ШКМ<i>.</i>';
+  c.querySelector('#hero').className='hero solo';c.querySelector('#an').className='ans';
+  c.querySelectorAll('.in').forEach(function(e){e.classList.remove('in')});c.querySelectorAll('.open').forEach(function(e){e.classList.remove('open')});
+  c.querySelectorAll('.more').forEach(function(e){e.textContent='Детальніше ↓'});c.querySelector('#ab').textContent='Показати підказку для батьків';
+  c.querySelectorAll('.tabs button').forEach(function(e,i){e.setAttribute('aria-selected',i===0)});c.querySelectorAll('.pan').forEach(function(e,i){e.classList.toggle('on',i===0)});
+  c.querySelectorAll('.sw').forEach(function(e){e.setAttribute('aria-pressed','true')});
+  c.querySelector('#photos').removeAttribute('style');c.querySelector('#pl').removeAttribute('style');
+  await ns.publish('<!doctype html>\n'+c.outerHTML)}catch(e){tm.textContent='Не вдалося зберегти. Спробуйте ще раз.'}});
+})();
+</script>
+</body>
+</html>
